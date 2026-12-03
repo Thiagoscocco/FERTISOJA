@@ -2,10 +2,10 @@
 
 
 a = Analysis(
-    ['fertisoja.py'],
+    ['main.py'],
     pathex=[],
     binaries=[],
-    datas=[('imagem.png', '.'), ('assets/Logo Thiago.png', 'assets')],
+    datas=[('assets/imagem.png', 'assets'), ('assets/Logo Thiago.png', 'assets'), ('assets/novo.ico', 'assets')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -35,5 +35,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['novo.ico'],
+    icon=['assets/novo.ico'],
 )
